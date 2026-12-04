@@ -2,7 +2,7 @@
 
 **Candidate Name:** Sindulakshmi
 **College | Roll Number:** College of engineering, Anna university, Guindy,| 2023103587
-**GitHub Link:** [PLACEHOLDER]
+**GitHub Link:** (https://github.com/Sindhulakshmi25/yubi-challenge-problem2.git)
 **Commit Hash:** [see submission message]
 
 ## 1 Problem Definition
