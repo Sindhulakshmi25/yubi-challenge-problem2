@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.venv-clean/
+.pytest_cache/
+outputs_audit/
